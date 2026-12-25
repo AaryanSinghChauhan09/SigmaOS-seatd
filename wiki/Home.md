@@ -1,6 +1,6 @@
 # SigmaOS-seatd
 
-Seat management daemon — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
+Seat management — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
 
 ## Overview
 

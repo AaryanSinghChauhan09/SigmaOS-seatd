@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Seat management daemon — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
+- **Description:** Seat management — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
 - **Working State:** **Implemented — seat/session engine + CLI complete**
 - **Component Metadata:** Name `SigmaOS-seatd` · Version `0.1.0` · Tier `1`
 - **Declared Maturity:** `Beta`

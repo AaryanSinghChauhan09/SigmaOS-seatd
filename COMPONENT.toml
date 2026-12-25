@@ -4,7 +4,7 @@ tier = 1
 stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Seat management daemon — seats, sessions, device tagging, VT activation (seatd/logind-inspired)"
+description = "Seat management — seats, sessions, device tagging, VT activation (seatd/logind-inspired)"
 upstream = []
 
 [contract]

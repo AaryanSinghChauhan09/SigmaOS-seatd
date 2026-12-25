@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-seatd
-- **Description:** Seat management daemon — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
+- **Description:** Seat management — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
 - **Implementation:** Rust — 6 source file(s), ~1225 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
