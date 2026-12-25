@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-seatd
 - **Description:** Seat management daemon — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
-- **Implementation:** Rust — 3 source file(s), ~494 LOC + 1 shell script(s), ~76 LOC
+- **Implementation:** Rust — 6 source file(s), ~1225 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Scaffold
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: onboard scaffold to fleet standard (2026-12-25)
-- **Working tree:** clean
+- **Last commit:** docs: add wiki/Home.md, docs index, agent status (2026-12-25)
+- **Working tree:** 10 uncommitted change(s)
 
 ## Connection status
 
