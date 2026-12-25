@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-seatd"
+tier = 1
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Seat management daemon — seats, sessions, device tagging, VT activation (seatd/logind-inspired)"
+upstream = []
+
+[contract]
+provides = ["sigmaos-seatd"]
+depends_on = ["SigmaOS-system"]
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
