@@ -5,14 +5,15 @@
 ## 1. Current Working Status
 
 - **Description:** Seat management daemon — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
-- **Working State:** **Scaffold — seed implementation only**
+- **Working State:** **Implemented — seat/session engine + CLI complete**
 - **Component Metadata:** Name `SigmaOS-seatd` · Version `0.1.0` · Tier `1`
-- **Declared Maturity:** `Scaffold`
-- **Test Evidence:** Compiles and passes AAA unit tests
-- **Next Milestone:** Hardware and runtime integration
+- **Declared Maturity:** `Beta`
+- **Test Evidence:** 14 tests green; e2e seat/device/session/activate/reap verified
+- **Next Milestone:** udev auto-tagging, logind D-Bus API, DRM master arbitration
 - **Primary Language & Build:** `Rust` (`Cargo.toml`)
 
 ## 2. What's next
 
-- Replace the seed implementation with the real seat management daemon.
-- Session/seat/device model, VT activation, logind/seatd parity.
+- udev auto-tagging of input devices to seats.
+- logind-compatible D-Bus API surface.
+- DRM master arbitration between sessions.

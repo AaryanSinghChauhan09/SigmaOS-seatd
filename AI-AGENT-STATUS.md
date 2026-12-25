@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-seatd
 - **Description:** Seat management daemon — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
 - **Implementation:** Rust — 6 source file(s), ~1225 LOC + 1 shell script(s), ~76 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: add wiki/Home.md, docs index, agent status (2026-12-25)
-- **Working tree:** 10 uncommitted change(s)
+- **Last commit:** feat: implement seat management — seats, sessions, device tagging, VT activation (2026-12-25)
+- **Working tree:** 3 uncommitted change(s)
 
 ## Connection status
 
@@ -25,11 +25,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Next milestone:** Hardware and runtime integration
-- **Test evidence:** Compiles and passes AAA unit tests
-- Declared next milestone: Hardware and runtime integration
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Beta`
+- **Next milestone:** udev auto-tagging, logind D-Bus API, DRM master arbitration
+- **Test evidence:** 14 tests green; e2e seat/device/session/activate/reap verified
+- Declared next milestone: udev auto-tagging, logind D-Bus API, DRM master arbitration
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development

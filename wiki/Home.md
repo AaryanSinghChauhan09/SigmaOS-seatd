@@ -4,7 +4,7 @@ Seat management daemon — seats, sessions, device tagging, VT activation (seatd
 
 ## Overview
 
-`SigmaOS-seatd` is a SigmaOS component repository (tier 1, Scaffold maturity).
+`SigmaOS-seatd` is a SigmaOS component repository (tier 1, Beta maturity).
 It follows the fleet-wide engineering principles: single responsibility,
 fail-fast errors, secure defaults, AAA-tested code, and SigmaOS identity
 only.
