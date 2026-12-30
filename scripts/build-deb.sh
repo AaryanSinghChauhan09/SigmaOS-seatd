@@ -75,7 +75,8 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Seat, session, and device management daemon
- SigmaOS-seatd — seat management: seats, sessions, device tagging, VT activation.
+ sigmaos-seatd manages seats, sessions, device tagging,
+ and VT activation for the SigmaOS session layer.
 CTL
 
 
