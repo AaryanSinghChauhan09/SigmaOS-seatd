@@ -74,7 +74,7 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: SigmaOS-seatd
+Description: Seat, session, and device management daemon
  SigmaOS-seatd — seat management: seats, sessions, device tagging, VT activation.
 CTL
 
