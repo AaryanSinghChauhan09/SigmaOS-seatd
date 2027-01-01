@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-seatd
 - **Description:** Seat management — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
-- **Implementation:** Rust — 6 source file(s), ~1225 LOC + 1 shell script(s), ~76 LOC
+- **Implementation:** Rust — 6 source file(s), ~1225 LOC + 2 shell script(s), ~204 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: sync description with registry canonical text (2026-12-25)
+- **Last commit:** skills: add debian-parity/testing/docs trio + AGENTS skill pointers (2027-01-01)
 - **Working tree:** clean
 
 ## Connection status
