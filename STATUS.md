@@ -17,3 +17,16 @@
 - udev auto-tagging of input devices to seats.
 - logind-compatible D-Bus API surface.
 - DRM master arbitration between sessions.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** udev auto-tagging, logind D-Bus API, DRM master arbitration
+- **Test evidence:** 14 tests green; e2e seat/device/session/activate/reap verified
+- Declared next milestone: udev auto-tagging, logind D-Bus API, DRM master arbitration
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
