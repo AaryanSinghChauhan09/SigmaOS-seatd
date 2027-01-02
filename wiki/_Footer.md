@@ -1,0 +1,1 @@
+**SigmaOS-seatd** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-seatd) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-seatd/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)

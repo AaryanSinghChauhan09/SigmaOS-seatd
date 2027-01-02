@@ -2,14 +2,55 @@
 
 Seat management — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
 
-## Overview
-
-`SigmaOS-seatd` is a SigmaOS component repository (tier 1, Beta maturity).
-It follows the fleet-wide engineering principles: single responsibility,
-fail-fast errors, secure defaults, AAA-tested code, and SigmaOS identity
-only.
+**Status:** Beta · stability `beta` · rust · GPL-3.0-or-later
 
 ## Component Contract
 
-See `COMPONENT.toml` for the machine-readable contract (`provides`,
-`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+- **Provides:** `sigmaos-seatd`
+- **Depends on:** `SigmaOS-system`
+- **Test evidence:** `14 tests green; e2e seat/device/session/activate/reap verified`
+- **Next milestone:** udev auto-tagging, logind D-Bus API, DRM master arbitration
+
+## Modules
+
+- `manager`
+- `model`
+- `runner`
+
+## Overview
+
+Seat management — seats, sessions, device tagging, VT activation (seatd/logind-inspired)
+
+- **Category:** System Services
+- **Engine:** seatd
+- **Tier:** 1
+- **Language:** Rust
+- **Provides:** sigmaos-seatd
+
+Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
+multi-repository component ecosystem.
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+```
+
+## Contract
+
+This component declares its interface in `COMPONENT.toml`:
+
+- `provides` — capabilities other components may depend on
+- `depends_on` — component names this component requires
+
+## License
+
+GPL-3.0-or-later — see [LICENSE](LICENSE).
+
+## See Also
+
+- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-seatd)
+- [README](../README.md) · [AGENTS](../AGENTS.md) · [COMPONENT.toml](../COMPONENT.toml)
+- [SigmaOS Fleet Registry](https://github.com/AaryanSinghChauhan09/SigmaOS)
+- [SigmaOS Documentation](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
