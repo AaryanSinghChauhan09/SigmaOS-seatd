@@ -1,6 +1,7 @@
 ## SigmaOS-seatd
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-seatd — Development Plan
 - [seatd_Wiki](seatd_Wiki.md) — SigmaOS-seatd Component Wiki
 
 ## Fleet
