@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-seatd — seat/session management CLI.
 //!
 //! Commands: seats | sessions | create-seat | remove-seat | add-device |
